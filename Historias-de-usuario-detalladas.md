@@ -6,7 +6,7 @@
 | [HU03](HU03) | Consultar listado de artistas | Como usuario visitante quiero ver el listado de artistas para escoger lo que más me interesan. | @c.borras   |
 | [HU04](HU04) | Consultar la información detallada de un artista | Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él. | @c.borras |
 | [HU05](HU05) | Consultar listado de coleccionistas | Como usuario quiero consultar el listado de coleccionistas para seleccionar el que más me interese.|@c.villamilc| 
-| [HU06](HU06) | Consultar la información detallada de coleccionista | Como usuario visitante quiero ver el detalle de un coleccionaista para conocer sus gustos musicales. | @c.villamilc   | 
+| [HU06](HU06) | Consultar la información detallada de coleccionista | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales. | @c.villamilc   | 
 | [HU07](HU07) | Crear álbum | Como coleccionista quiero agregar un álbum al listado. | @p.mykoda   |
 | [HU08](HU08) |  Asociar tracks con un álbum | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo. | @p.mykoda |
 | [HU09](HU09) | Comentar un álbum | Como coleccionista quiero comentar un álbum para dar a conocer mi opinión.|| 
