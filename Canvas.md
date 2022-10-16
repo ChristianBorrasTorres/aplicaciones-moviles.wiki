@@ -1,2 +1,2 @@
-![Grupo3-CanvasDeEquipo (1)](https://user-images.githubusercontent.com/98656753/196063879-5ae554be-8243-4ac4-bdd7-dcfe9f563c1d.jpg)
+![Canva grupo 3](https://user-images.githubusercontent.com/98656753/196063915-5e95f64c-cc4d-49b0-a67f-0c87fb41f037.png)
 Enlace del Canva en Miro: https://miro.com/welcomeonboard/djNxN2lqbGwxTXpKMjdJOHZSRUZGcjZGODZPVWFEUkI5WW1HUkZlaFR5SlFWcjRzcUR2ZkpreXVuVkF2dnB4OXwzNDU4NzY0NTMxNTM5NDg2MDk4fDI=?share_link_id=617745669569
