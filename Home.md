@@ -52,7 +52,8 @@
 | 5.	Respeto: Cada miembro debe respetar las ideas y sugerencias de los compañeros con el fin de tener un ambiente sano y respetuoso.  | 
 
 * _Así mismo este es el Registro y contrato hecho por el equipo:_ [Contrato (1).pdf](https://github.com/ChristianBorrasTorres/aplicaciones-moviles/files/9790926/Contrato.1.pdf)
-
+## Mockup Figma 
+Enlace interactivo del MockUp: https://www.figma.com/proto/Bg3vP13esauYi2hTFSyXUs/Vinilos-Application?node-id=1%3A2&scaling=scale-down&page-id=0%3A1&starting-point-node-id=1%3A2
 
 ## [Sprint 1](Sprint-1)
 ## [Sprint 2](Sprint-2)
