@@ -7,11 +7,10 @@
 * [Flujo de trabajo](Flujo-de-trabajo)
 * [Cálculo de la velocidad](Cáculo-de-la-velocidad)
 * [Mockup Figma](Mockup-Figma)
-#### [Inception](Inception)
 
-#### [Inception](Inception)
-
-#### [Inception](Inception)
+### [Sprint 1](Sprint-1)
+### [Sprint 2](Sprint-2)
+### [Sprint 3](Sprint-3)
 
 --------------
 #### Historias de usuario
