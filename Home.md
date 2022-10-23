@@ -127,7 +127,13 @@ Actas de las reuniones hechas en la fase de Inception:
 *[ACTA DE REUNIÓN NÚMERO UNO.pdf](https://github.com/ChristianBorrasTorres/aplicaciones-moviles/files/9847352/ACTA.DE.REUNION.NUMERO.UNO.pdf)
 
 *[ACTA DE REUNIÓN NÚMERO DOS.pdf](https://github.com/ChristianBorrasTorres/aplicaciones-moviles/files/9847353/ACTA.DE.REUNION.NUMERO.DOS.pdf)
-##[Retrospectiva](Retrospectiva)
+## [Retrospectiva](Retrospectiva)
+## Retroalimentación
+| Retroalimentación         | 
+|------------------------|
+|Segunda reunión|
+|Agregar descripción de como se hizo el cáculo de HU's|
+
 
 ## [Sprint 1](Sprint-1)
 ## [Sprint 2](Sprint-2)
