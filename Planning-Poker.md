@@ -1,0 +1,1 @@
+Video del desarrolló del Planning Poker y el Backlog, [https://youtu.be/y4HrOktghFc.](https://youtu.be/y4HrOktghFc)
