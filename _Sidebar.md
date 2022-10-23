@@ -2,6 +2,7 @@
 * [Canvas](Canvas)
 * [User Map](User-Map)
 #### [Inception](Inception)
+* [Reuniones Inception](Reuniones-Inception)
 * [Backlog](Backlog)
 * [Franja de reunión y Reglas](Franja-de-trabajo-y-Reglas)
 * [Flujo de trabajo](Flujo-de-trabajo)
