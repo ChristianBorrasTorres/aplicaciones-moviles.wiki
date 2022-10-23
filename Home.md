@@ -2,6 +2,9 @@
 ## [Inception](Inception)
 ### [Backlog](Backlog)
 # Sprint 1
+## Descripción del backlog del producto/como se hizo el cálculo de los puntos de HU
+Primero que todo, y conforme a lo aprendido en el ciclo pasado se realizo la estimación de una Historia de Usuario Base en este caso la HU 06 "Consultar la información detallada de coleccionista", para lo cual se analizaron las posibles actividades a realizar y el tiempo que podría llegar a darse, asi como los puntos de historia para despues realizar el cálculo de velocidad del equipo, como se puede obrservar en el siguiente Excel [MISW-DA-CalculoVelocidad-Moviles.xlsx](https://github.com/ChristianBorrasTorres/aplicaciones-moviles/files/9847071/MISW-DA-CalculoVelocidad-Moviles.xlsx), luego de ello se realizo un Planning Poker en el que se utilizo la escala Fibonacci, en esta página web https://planningpokeronline.com/, finalmente el equipo paso por cada una de las HU para calcular sus puntos, y escoger cuales serian las 8 que se iban a desarrollar, se decidio seguir las opciones planteadas por el programa, teniendo la planificación del Backlog en el primer Sprint con 2 HU, el segundo y tercero con tres, en este enlace se peude ver el video de como se realizo el cálculo de los PHU https://youtu.be/y4HrOktghFc.
+
 ## Historias de usuario vinilos
 | Identificador          | Nombre       | Descripción     | Responsable | Puntos de Historia | 
 |------------------------|--------------|-----------------|-------------| -------------|
