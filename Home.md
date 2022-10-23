@@ -123,6 +123,11 @@ Primero que todo, y conforme a lo aprendido en el ciclo pasado se realizo la est
 * _Así mismo este es el Registro y contrato hecho por el equipo:_ [Contrato (1).pdf](https://github.com/ChristianBorrasTorres/aplicaciones-moviles/files/9790926/Contrato.1.pdf)
 ## [Mockup Figma](Mockup-Figma)
 Enlace interactivo del MockUp: https://www.figma.com/proto/Bg3vP13esauYi2hTFSyXUs/Vinilos-Application?node-id=1%3A2&scaling=scale-down&page-id=0%3A1&starting-point-node-id=1%3A2
+Actas de las reuniones hechas en la fase de Inception:
+*[ACTA DE REUNIÓN NÚMERO UNO.pdf](https://github.com/ChristianBorrasTorres/aplicaciones-moviles/files/9847352/ACTA.DE.REUNION.NUMERO.UNO.pdf)
+
+*[ACTA DE REUNIÓN NÚMERO DOS.pdf](https://github.com/ChristianBorrasTorres/aplicaciones-moviles/files/9847353/ACTA.DE.REUNION.NUMERO.DOS.pdf)
+
 
 ## [Sprint 1](Sprint-1)
 ## [Sprint 2](Sprint-2)
