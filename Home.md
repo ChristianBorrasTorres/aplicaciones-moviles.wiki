@@ -27,49 +27,7 @@ Primero que todo, y conforme a lo aprendido en el ciclo pasado se realizo la est
 |13|Pruebas Unitarias de las tareas realizadas para el cumplimiento de la HU02|HU02|
 |14|Pruebas E2E de las tareas realizadas para el cumplimiento de la HU02|HU02|
 |15|Pruebas Cross-device de las funcionalidades de la aplicación.|HU02|
-|16|En la parte superior derecha se debe evidenciar un botón que permita navegar al usuario por las otras interfaces.|HU03|
-|17|En la parte superior de la pantalla se debe ver el título Artistas.|HU03|
-|18|Se debe desplegar un listado de Artistas., haciendo uso del servicio dado en el BackEnd para dicha acción|HU03|
-|19|En ese listado se debe observar una foto del artista en la parte izquierda, trayendo la foto del Artista de la base de datos|HU03|
-|20|En ese listado se debe observar el nombre del artista en la parte derecha, trayendo la infromación desde el BackEnd.|HU03|
-|21|Se debe desarrollar un enlace entre las vistas del listado de artistas y el detalle del artista, para que al hacer clic en la foto o el nombre del artista se redirija al usuario al detalle.|HU03|
-|22|En la parte superior izquierda se debe encontrar un botón tipo flecha que permita al usuario regresar a la lista de artistas, o a cualquier vista previa desde donde el usuario se haya redireccionado.|HU04|
-|23|En pantalla se debe ver la imagen del artista, esto haciendo uso del servicio y la función del BackEnd.|HU04|
-|24|Debajo de la imagen del artista debe haber un párrafo que permita al usuario saber más información del artista, esta debe ser traida de la descripción del músico en el BackEnd.|HU04|
-|25|Pruebas Unitarias|HU04|
-|26|Pruebas e2e|HU04|
-|27|Pruebas Corss-device|HU04|
-|28|Crear el servicio de consulta de la API|HU05|
-|29|Crear layout y activity listado coleccionistas|HU05|
-|30|Pruebas unitarias|HU05|
-|31|Redireccionar detalle coleccionista|HU05|
-|32|Prueba E2E|HU05|
-|33|Pruebas cross-device||
-|34|Pruebas Unitarias|HU03|
-|35|Prueba E2E|HU03|
-|36|Pruebas cross-device|HU03|
-|37|Crear el modelo del coleccionista|HU06|
-|38|Crear view coleccionista|HU06|
-|39|Crear servicio para traer la informacion del coleccionista|HU06|
-|40|Crear lista desplegable artistas|HU06|
-|41|Crear lista desplegable albumes|HU06|
-|42|Redireccionar de la lista desplegable artistas al detalle del artista seleccionado|HU06|
-|43|Redireccionar de la lista desplegable albumes al detalle del album seleccionado|HU06|
-|44|Pruebas unitarias|HU06|
-|45|Pruebas E2E|HU06|
-|46|Cross-device testing|HU06|
-|47|Crear layout y activity Crear Album|HU07|
-|48|Crear servicio para guardar la informacion del nuevo album en el backend|HU07|
-|49|Redireccionar la vista Crear Album al detalle del Album creado|HU07|
-|50|Pruebas unitarias|HU07|
-|51|Pruebas E2E|HU07|
-|52|Cross-device testing|HU07|
-|53|Crear layout y activity de Crear Track|HU08|
-|54|Crear servicio para guardar la informacion del nuevo track y su asociación a un álbum en el backend|HU08|
-|55|Redireccionar la vista Crear Track al detalle del Album asociado|HU08|
-|56|Pruebas unitarias|HU08|
-|57|Pruebas E2E|HU08|
-|58|Cross-device testing|HU08|
+
 
 ### [Retrospectiva](Retrospectiva)
 
@@ -79,13 +37,58 @@ Primero que todo, y conforme a lo aprendido en el ciclo pasado se realizo la est
 | [HU03](HU03) | Consultar listado de artistas | Como usuario visitante quiero ver el listado de artistas para escoger lo que más me interesan. | @c.borras   | 3 | 
 | [HU04](HU04) | Consultar la información detallada de un artista | Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él. | @c.borras | 5 | 
 | [HU05](HU05) | Consultar listado de coleccionistas | Como usuario quiero consultar el listado de coleccionistas para seleccionar el que más me interese.|@c.villamilc| 3 | 
+
+### Tareas Sprint 2
+|1|En la parte superior derecha se debe evidenciar un botón que permita navegar al usuario por las otras interfaces.|HU03|
+|2|En la parte superior de la pantalla se debe ver el título Artistas.|HU03|
+|3|Se debe desplegar un listado de Artistas., haciendo uso del servicio dado en el BackEnd para dicha acción|HU03|
+|4|En ese listado se debe observar una foto del artista en la parte izquierda, trayendo la foto del Artista de la base de datos|HU03|
+|5|En ese listado se debe observar el nombre del artista en la parte derecha, trayendo la infromación desde el BackEnd.|HU03|
+|6|Se debe desarrollar un enlace entre las vistas del listado de artistas y el detalle del artista, para que al hacer clic en la foto o el nombre del artista se redirija al usuario al detalle.|HU03|
+|7|Pruebas Unitarias|HU03|
+|8|Prueba E2E|HU03|
+|9|Pruebas cross-device|HU03|
+|10|En la parte superior izquierda se debe encontrar un botón tipo flecha que permita al usuario regresar a la lista de artistas, o a cualquier vista previa desde donde el usuario se haya redireccionado.|HU04|
+|11|En pantalla se debe ver la imagen del artista, esto haciendo uso del servicio y la función del BackEnd.|HU04|
+|12|Debajo de la imagen del artista debe haber un párrafo que permita al usuario saber más información del artista, esta debe ser traida de la descripción del músico en el BackEnd.|HU04|
+|13|Pruebas Unitarias|HU04|
+|14|Pruebas e2e|HU04|
+|15|Pruebas Corss-device|HU04|
+|16|Crear el servicio de consulta de la API|HU05|
+|17|Crear layout y activity listado coleccionistas|HU05|
+|18|Pruebas unitarias|HU05|
+|19|Redireccionar detalle coleccionista|HU05|
+|20|Prueba E2E|HU05|
+|21|Pruebas cross-device|HU05|
 # Sprint 3
 | Identificador          | Nombre       | Descripción     | Responsable | Puntos de Historia | 
 |------------------------|--------------|-----------------|-------------| -------------|
 | [HU06](HU06) | Consultar la información detallada de coleccionista | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales. | @c.villamilc   | 5 | 
 | [HU07](HU07) | Crear álbum | Como coleccionista quiero agregar un álbum al listado. | @p.mykoda   | 5 | 
 | [HU08](HU08) |  Asociar tracks con un álbum | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo. | @p.mykoda | 5 | 
-
+### Tareas Sprint 3
+|1|Crear el modelo del coleccionista|HU06|
+|2|Crear view coleccionista|HU06|
+|3|Crear servicio para traer la informacion del coleccionista|HU06|
+|4|Crear lista desplegable artistas|HU06|
+|5|Crear lista desplegable albumes|HU06|
+|6|Redireccionar de la lista desplegable artistas al detalle del artista seleccionado|HU06|
+|7|Redireccionar de la lista desplegable albumes al detalle del album seleccionado|HU06|
+|8|Pruebas unitarias|HU06|
+|9|Pruebas E2E|HU06|
+|10|Cross-device testing|HU06|
+|11|Crear layout y activity Crear Album|HU07|
+|12|Crear servicio para guardar la informacion del nuevo album en el backend|HU07|
+|13|Redireccionar la vista Crear Album al detalle del Album creado|HU07|
+|14|Pruebas unitarias|HU07|
+|15|Pruebas E2E|HU07|
+|16|Cross-device testing|HU07|
+|17|Crear layout y activity de Crear Track|HU08|
+|18|Crear servicio para guardar la informacion del nuevo track y su asociación a un álbum en el backend|HU08|
+|19|Redireccionar la vista Crear Track al detalle del Album asociado|HU08|
+|20|Pruebas unitarias|HU08|
+|21|Pruebas E2E|HU08|
+|22|Cross-device testing|HU08|
 # Historias que no se desarrollan en los Sprint
 | Identificador          | Nombre       | Descripción     | Responsable | Puntos de Historia | 
 |------------------------|--------------|-----------------|-------------| -------------|
