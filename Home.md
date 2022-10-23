@@ -9,6 +9,70 @@ Primero que todo, y conforme a lo aprendido en el ciclo pasado se realizo la est
 |------------------------|--------------|-----------------|-------------| -------------|
 | [HU01](HU01) | Consultar catálogo de álbumes | Como usuario quiero navegar el catálogo de los álbumes para escoger los que más me interesan.|@al.cardona| 3 | 
 | [HU02](HU02) | Consultar la información detallada de un álbum | Como usuario quiero ver el detalle de un álbum para ampliar la información sobre él. | @al.cardona   | 5 | 
+
+| Número          |Nombre       |HU     |
+|------------------------|--------------|-----------------|
+|1|Crear el servicio de consulta de la API|HU01|
+|2|Crear la Activity para mostrar la información de los álbumes|HU01|
+|3|Crear el layout para desplegar la información de los álbumes|HU01|
+|4|Crear el adaptador de API|HU01|
+|5|Crear todos los modelos: album, band, collector, prize, performer, musician, track, comment|HU01|
+|6|Crear clase para convertir la respuesta de la consulta de los álbumes a objetos de tipo álbum|HU01|
+|7|Crear pruebas unitarias|HU01|
+|8|Crear pruebas End to End|HU01|
+|9|Crear pruebas Cross Device|HU01|
+|10|La vista debe ser accesible desde el listado de álbumes, al dar clic sobre el álbum del que se desea ver el detalle.|HU02|
+|11|En la parte superior de la pantalla debe mostrarse una imagen de la carátula del álbum. En la parte inferior se debe mostrar toda la información disponible para dicho álbum: Nombre, fecha de lanzamiento, género y descripción, todo lo anterior se extraer desde la API de vinilos.|HU02|
+|12|En el appbar de la pantalla debe estar disponible un botón para regresar al listado de álbumes.|HU02|
+|13|Pruebas Unitarias de las tareas realizadas para el cumplimiento de la HU02|HU02|
+|14|Pruebas E2E de las tareas realizadas para el cumplimiento de la HU02|HU02|
+|15|Pruebas Cross-device de las funcionalidades de la aplicación.|HU02|
+|16|En la parte superior derecha se debe evidenciar un botón que permita navegar al usuario por las otras interfaces.|HU03|
+|17|En la parte superior de la pantalla se debe ver el título Artistas.|HU03|
+|18|Se debe desplegar un listado de Artistas., haciendo uso del servicio dado en el BackEnd para dicha acción|HU03|
+|19|En ese listado se debe observar una foto del artista en la parte izquierda, trayendo la foto del Artista de la base de datos|HU03|
+|20|En ese listado se debe observar el nombre del artista en la parte derecha, trayendo la infromación desde el BackEnd.|HU03|
+|21|Se debe desarrollar un enlace entre las vistas del listado de artistas y el detalle del artista, para que al hacer clic en la foto o el nombre del artista se redirija al usuario al detalle.|HU03|
+|22|En la parte superior izquierda se debe encontrar un botón tipo flecha que permita al usuario regresar a la lista de artistas, o a cualquier vista previa desde donde el usuario se haya redireccionado.|HU04|
+|23|En pantalla se debe ver la imagen del artista, esto haciendo uso del servicio y la función del BackEnd.|HU04|
+|24|Debajo de la imagen del artista debe haber un párrafo que permita al usuario saber más información del artista, esta debe ser traida de la descripción del músico en el BackEnd.|HU04|
+|25|Pruebas Unitarias|HU04|
+|26|Pruebas e2e|HU04|
+|27|Pruebas Corss-device|HU04|
+|28|Crear el servicio de consulta de la API|HU05|
+|29|Crear layout y activity listado coleccionistas|HU05|
+|30|Pruebas unitarias|HU05|
+|31|Redireccionar detalle coleccionista|HU05|
+|32|Prueba E2E|HU05|
+|33|Pruebas cross-device||
+|34|Pruebas Unitarias|HU03|
+|35|Prueba E2E|HU03|
+|36|Pruebas cross-device|HU03|
+|37|Crear el modelo del coleccionista|HU06|
+|38|Crear view coleccionista|HU06|
+|39|Crear servicio para traer la informacion del coleccionista|HU06|
+|40|Crear lista desplegable artistas|HU06|
+|41|Crear lista desplegable albumes|HU06|
+|42|Redireccionar de la lista desplegable artistas al detalle del artista seleccionado|HU06|
+|43|Redireccionar de la lista desplegable albumes al detalle del album seleccionado|HU06|
+|44|Pruebas unitarias|HU06|
+|45|Pruebas E2E|HU06|
+|46|Cross-device testing|HU06|
+|47|Crear layout y activity Crear Album|HU07|
+|48|Crear servicio para guardar la informacion del nuevo album en el backend|HU07|
+|49|Redireccionar la vista Crear Album al detalle del Album creado|HU07|
+|50|Pruebas unitarias|HU07|
+|51|Pruebas E2E|HU07|
+|52|Cross-device testing|HU07|
+|53|Crear layout y activity de Crear Track|HU08|
+|54|Crear servicio para guardar la informacion del nuevo track y su asociación a un álbum en el backend|HU08|
+|55|Redireccionar la vista Crear Track al detalle del Album asociado|HU08|
+|56|Pruebas unitarias|HU08|
+|57|Pruebas E2E|HU08|
+|58|Cross-device testing|HU08|
+
+### [Retrospectiva](Retrospectiva)
+
 # Sprint 2
 | Identificador          | Nombre       | Descripción     | Responsable | Puntos de Historia | 
 |------------------------|--------------|-----------------|-------------| -------------|
