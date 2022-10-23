@@ -7,9 +7,9 @@
 * [Flujo de trabajo](Flujo-de-trabajo)
 * [Cálculo de la velocidad](Cáculo-de-la-velocidad)
 * [Mockup Figma](Mockup-Figma)
-### [Sprint 1](Sprint-1)
-### [Sprint 2](Sprint-2)
-### [Sprint 3](Sprint-3)
+#### [Sprint 1](Sprint-1)
+#### [Sprint 2](Sprint-2)
+#### [Sprint 3](Sprint-3)
 
 --------------
 #### Historias de usuario
