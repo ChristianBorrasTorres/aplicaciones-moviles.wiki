@@ -131,7 +131,7 @@ Actas de las reuniones hechas en la fase de Inception:
 ## Retroalimentación
 | Retroalimentación         | 
 |------------------------|
-|Segunda reunión|
+|Evidencia reunion de equipo semana dos|
 |Agregar descripción de como se hizo el cáculo de HU's|
 
 
