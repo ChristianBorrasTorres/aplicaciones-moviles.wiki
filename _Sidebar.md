@@ -9,4 +9,5 @@
 * [Mockup Figma](Mockup-Figma)
 --------------
 #### Historias de usuario
+* [Planning Poker](Planning-Poker)
 * [Historias de usuario detalladas](Historias-de-usuario-detalladas)
