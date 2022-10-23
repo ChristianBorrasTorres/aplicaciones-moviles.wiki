@@ -39,6 +39,8 @@ Primero que todo, y conforme a lo aprendido en el ciclo pasado se realizo la est
 | [HU05](HU05) | Consultar listado de coleccionistas | Como usuario quiero consultar el listado de coleccionistas para seleccionar el que más me interese.|@c.villamilc| 3 | 
 
 ### Tareas Sprint 2
+| Número          |Nombre       |HU     |
+|------------------------|--------------|-----------------|
 |1|En la parte superior derecha se debe evidenciar un botón que permita navegar al usuario por las otras interfaces.|HU03|
 |2|En la parte superior de la pantalla se debe ver el título Artistas.|HU03|
 |3|Se debe desplegar un listado de Artistas., haciendo uso del servicio dado en el BackEnd para dicha acción|HU03|
@@ -67,6 +69,8 @@ Primero que todo, y conforme a lo aprendido en el ciclo pasado se realizo la est
 | [HU07](HU07) | Crear álbum | Como coleccionista quiero agregar un álbum al listado. | @p.mykoda   | 5 | 
 | [HU08](HU08) |  Asociar tracks con un álbum | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo. | @p.mykoda | 5 | 
 ### Tareas Sprint 3
+| Número          |Nombre       |HU     |
+|------------------------|--------------|-----------------|
 |1|Crear el modelo del coleccionista|HU06|
 |2|Crear view coleccionista|HU06|
 |3|Crear servicio para traer la informacion del coleccionista|HU06|
