@@ -197,6 +197,9 @@ En el control de cambios, se hace el seguimiento de los cambios solicitados aun 
 
 ## Modelo de paquetes
 ![paquetes](https://user-images.githubusercontent.com/98656753/199754005-a764f105-748c-4c0f-85da-0f979b581a91.png)
+## Enlace Documento de Arquitectura: [Documento.de.Arquitectura (2) (1).pdf](https://github.com/ChristianBorrasTorres/aplicaciones-moviles/files/9930315/Documento.de.Arquitectura.2.1.pdf)
+
+## Enlace Documento de Estrategia de pruebas: [Estragia de pruebas.pdf](https://github.com/ChristianBorrasTorres/aplicaciones-moviles/files/9930318/Estragia.de.pruebas.pdf)
 
 ## [Sprint 2](Sprint-2)
 ## [Sprint 3](Sprint-3)
