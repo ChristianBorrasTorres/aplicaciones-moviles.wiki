@@ -1,0 +1,1 @@
+## Enlace Documento de Estrategia de pruebas: [Estragia de pruebas.pdf](https://github.com/ChristianBorrasTorres/aplicaciones-moviles/files/9930318/Estragia.de.pruebas.pdf)
