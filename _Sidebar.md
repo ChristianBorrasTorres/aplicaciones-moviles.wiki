@@ -11,6 +11,8 @@
 * Retrospectiva
 #### [Sprint 1](Sprint-1)
 * [Reuniones Sprint 1](Reuniones-print-1)
+* [Documento de Arquitectura](Documento-de-Arquitectura)
+* [Estrategia de Pruebas](Estrategia-de-Pruebas)
 #### [Sprint 2](Sprint-2)
 * [Reuniones Sprint 2](Reuniones-print-2)
 #### [Sprint 3](Sprint-3)
