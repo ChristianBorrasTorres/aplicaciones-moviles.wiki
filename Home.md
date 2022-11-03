@@ -145,11 +145,11 @@ Actas de las reuniones hechas en la fase de Inception:
 # Documento de Arquitectura
 ## Información del equipo de desarrollo
 
-| **Proyecto**     | E-Porra        | 
+| **Proyecto**     | Vinilos       | 
 |----------------  |----------------|
 
 
-| Grupo        | Grupo 32       | 
+| Grupo        | Grupo 3       | 
 |----------------  |----------------|
 
 
