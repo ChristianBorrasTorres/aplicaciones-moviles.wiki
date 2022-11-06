@@ -181,12 +181,12 @@ para dispositivos Android, por lo tanto, el desarrollo se hará utilizando el le
 
 En el control de cambios, se hace el seguimiento de los cambios solicitados aun no se han incluido puesto que no ha habido retroalimentación.
 
-|**ID**   |  ** Nombre**   |
+|**ID**   |  W3  |
 |----------------  |----------------|
-|     **Tipo**             |  
-|        **Cambio**          |  
-|          **Impacto**        |         | 
-|        **Decisión**          |  | 
+|     **Tipo**             | Diseño de tecnología |
+|        **Cambio**          | Ninguno |
+|          **Impacto**        |     Inicial, aun no se ha dado retroalimentación del documento    | 
+|        **Decisión**          | Ninguna | 
 
 
 ## Vista funcional-Modelo componente-conector
