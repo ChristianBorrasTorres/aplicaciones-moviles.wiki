@@ -10,7 +10,7 @@
 * [Mockup Figma](Mockup-Figma)
 #### [Sprint 1](Sprint-1)
 * [Reuniones Sprint 1](Reuniones-print-1)
-* [Retrospectiva](Retrospectiva)
+* [Retrospectiva Inception](Retrospectiva)
 * [Documento de Arquitectura](Documento-de-Arquitectura)
 * [Estrategia de Pruebas](Estrategia-de-Pruebas)
 #### [Sprint 2](Sprint-2)
