@@ -29,8 +29,6 @@ Primero que todo, y conforme a lo aprendido en el ciclo pasado se realizo la est
 |15|Pruebas Cross-device de las funcionalidades de la aplicación.|HU02|
 
 
-### [Retrospectiva](Retrospectiva)
-
 # Sprint 2
 | Identificador          | Nombre       | Descripción     | Responsable | Puntos de Historia | 
 |------------------------|--------------|-----------------|-------------| -------------|
