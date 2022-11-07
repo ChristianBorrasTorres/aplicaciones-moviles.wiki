@@ -174,8 +174,8 @@ para dispositivos Android, por lo tanto, el desarrollo se hará utilizando el le
 ## Requerimientos
 | Identificador          | Nombre       | Descripción     | Responsable | Puntos de Historia | 
 |------------------------|--------------|-----------------|-------------| -------------|
-| [HU01](HU01) | Consultar catálogo de álbumes | Como usuario quiero navegar el catálogo de los álbumes para escoger los que más me interesan.|@al.cardona| 3 | 
-| [HU02](HU02) | Consultar la información detallada de un álbum | Como usuario quiero ver el detalle de un álbum para ampliar la información sobre él. | @al.cardona   | 5 | 
+| [HU01](HU01) | Consultar catálogo de álbumes | Como usuario quiero navegar el catálogo de los álbumes para escoger los que más me interesan.|todos| 3 | 
+| [HU02](HU02) | Consultar la información detallada de un álbum | Como usuario quiero ver el detalle de un álbum para ampliar la información sobre él. | todos   | 5 | 
 
 ## Control de cambios
 
