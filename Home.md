@@ -196,7 +196,8 @@ En el control de cambios, se hace el seguimiento de los cambios solicitados aun 
 ![class-diagram](https://user-images.githubusercontent.com/98656753/199753728-a3bcc1b8-173b-487c-a756-dc724c8cce80.jpeg)
 
 ## Modelo de paquetes
-![paquetes](https://user-images.githubusercontent.com/98656753/199754005-a764f105-748c-4c0f-85da-0f979b581a91.png)
+![Diagrama de paquetes](https://user-images.githubusercontent.com/98656753/200204320-9ac18db6-dfa2-4439-9b24-a4ebf53e7aeb.png)
+
 ## Enlace Documento de Arquitectura: [Documento.de.Arquitectura (2) (1).pdf](https://github.com/ChristianBorrasTorres/aplicaciones-moviles/files/9930315/Documento.de.Arquitectura.2.1.pdf)
 
 ## Enlace Documento de Estrategia de pruebas: [Estragia de pruebas.pdf](https://github.com/ChristianBorrasTorres/aplicaciones-moviles/files/9930318/Estragia.de.pruebas.pdf)
