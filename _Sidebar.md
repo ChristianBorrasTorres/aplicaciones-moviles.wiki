@@ -13,6 +13,7 @@
 * [Retrospectiva Inception](Retrospectiva)
 * [Documento de Arquitectura](Documento-de-Arquitectura)
 * [Estrategia de Pruebas](Estrategia-de-Pruebas)
+* [Resultados de la Estrategia de Pruebas](Resultados-de-la-Estrategia-de-Pruebas)
 #### [Sprint 2](Sprint-2)
 * [Reuniones Sprint 2](Reuniones-print-2)
 #### [Sprint 3](Sprint-3)
