@@ -202,6 +202,9 @@ En el control de cambios, se hace el seguimiento de los cambios solicitados aun 
 
 ## Enlace Documento de Estrategia de pruebas: [Estragia de pruebas.pdf](https://github.com/ChristianBorrasTorres/aplicaciones-moviles/files/9930318/Estragia.de.pruebas.pdf)
 
+## [Resultados de la Estrategia de Pruebas](Resultados-de-la-Estrategia-de-Pruebas)
+### Teniendo en cuenta las Historias de Usuario escogidas, se hizo uso solamente de test manuales, (esto es navegar a través de la aplicación desde el celular), y pruebas automatizadas con Espresso, en este punto se manifiesta que tanto para la HU1 como para la HU2, se realizo completamente la prueba E2E con las dos, integrando los casos de prueba en un solo escenario.
+
 ## [Sprint 2](Sprint-2)
 ## [Sprint 3](Sprint-3)
 
