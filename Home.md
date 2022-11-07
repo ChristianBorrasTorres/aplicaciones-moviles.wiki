@@ -190,7 +190,7 @@ En el control de cambios, se hace el seguimiento de los cambios solicitados aun 
 
 
 ## Vista funcional-Modelo componente-conector
-![WhatsApp Image 2022-10-30 at 7 06 29 PM (1)](https://user-images.githubusercontent.com/98656753/199753711-2a2ffed0-1156-4a43-9d77-312393350076.jpeg)
+![WhatsApp Image 2022-10-30 at 6 54 04 PM](https://user-images.githubusercontent.com/98656753/200205285-594674f2-ccc3-459c-b2e3-d407b3f0fe2c.jpeg)
 
 ## Vista de información-Modelo de clases (Modelo de dominio de la aplicación)
 ![class-diagram](https://user-images.githubusercontent.com/98656753/199753728-a3bcc1b8-173b-487c-a756-dc724c8cce80.jpeg)
