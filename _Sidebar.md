@@ -17,6 +17,7 @@
 #### [Sprint 2](Sprint-2)
 * [Reuniones Sprint 2](Reuniones-print-2)
 * [Retrospectiva Sprint 1](Retrospectiva-Sprint-1)
+* [Documento de Arquitectura Sprint 2](Documento-de-Arquitectura-Sprint-2)
 #### [Sprint 3](Sprint-3)
 * [Reuniones Sprint 3](Reuniones-print-3)
 --------------
