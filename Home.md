@@ -274,6 +274,7 @@ En el control de cambios, se hace el seguimiento de los cambios solicitados aun 
 [Documento de Arquitectura Sprint 2.pdf](https://github.com/ChristianBorrasTorres/aplicaciones-moviles/files/10051914/Documento.de.Arquitectura.Sprint.2.pdf)
 
 ## Enlace Documento de Estrategia de pruebas: 
+[Estragia.de.pruebas Semana 6.pdf](https://github.com/ChristianBorrasTorres/aplicaciones-moviles/files/10053397/Estragia.de.pruebas.Semana.6.pdf)
 
 ## Reflexión Estimación Sprint 1 y Burndownchart
 En la implementación de las tareas asignadas se revisó la estimación realizada para el Sprint 1 respecto a la ejecución real, lo que llevo a realización del siguiente cuadro:
@@ -295,6 +296,7 @@ Las micro optimizaciones realizadas y su detalle se pueden evidenciar tanto en l
 Se puede acceder los escenarios, casos, y demás en las demás hojas del Excel:
 ![pruebas](https://user-images.githubusercontent.com/98656753/200210674-84052b0d-e771-4fd4-966d-b259b30b0633.png)
 ## [Resultados del perfilamiento](Resultados-del-perfilamiento)
+[Reporte de perfilamiento de la app.pdf](https://github.com/ChristianBorrasTorres/aplicaciones-moviles/files/10053399/Reporte.de.perfilamiento.de.la.app.pdf)
 
 ## [Sprint 3](Sprint-3)
 
