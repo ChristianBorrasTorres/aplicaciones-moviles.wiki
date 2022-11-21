@@ -1,0 +1,2 @@
+Las micro optimizaciones realizadas y su detalle se pueden evidenciar tanto en la rama dispuesta para estas, asi mismo se presenta un documento con lo detallado:
+[OPTIMIZACION_LINT.pdf](https://github.com/ChristianBorrasTorres/aplicaciones-moviles/files/10052496/OPTIMIZACION_LINT.pdf)
