@@ -211,5 +211,90 @@ Se puede acceder los escenarios, casos, y demás en las demás hojas del Excel:
 ![pruebas](https://user-images.githubusercontent.com/98656753/200210674-84052b0d-e771-4fd4-966d-b259b30b0633.png)
 
 ## [Sprint 2](Sprint-2)
+# [Reuniones Sprint 2](Reuniones-print-2)
+# [Retrospectiva Sprint 1](Retrospectiva-Sprint-1)
+# Documento de Arquitectura
+## Información del equipo de desarrollo
+
+| **Proyecto**     | Vinilos       | 
+|----------------  |----------------|
+
+
+| Grupo        | Grupo 3       | 
+|----------------  |----------------|
+
+
+
+|**Integrantes**   |   Nombre   |
+|----------------  |----------------|
+|                  | Patrick Mykoda | 
+|                  | Alba Ligia Cardona Montoya  | 
+|                  | Carlos Eduardo Villamil Castañeda         | 
+|                  | Christian Borrás Torres | 
+
+## Contexto
+El grupo ha sido contratado por la empresa The Software Design Company (TSDC) para crear la
+versión para dispositivos móviles de la aplicación Vinilos. Aprovechando la experiencia previa
+en desarrollo de aplicaciones. En esa medida, para la versión móvil se usará una API REST que está
+previamente desarrollada y es muy similar a la API que se ha utilizado en la versión web de Vinilos. El
+reto principal con la versión móvil de Vinilos es replicar la funcionalidad existente, teniendo en cuenta
+las restricciones de diseño que imponen los dispositivos móviles a nivel de hardware, políticas del
+sistema operativo Android y su modelo de programación. La versión que liberaremos al mercado será
+para dispositivos Android, por lo tanto, el desarrollo se hará utilizando el lenguaje Kotlin. 
+
+## Requerimientos
+| Identificador          | Nombre       | Descripción     | Responsable | Puntos de Historia | 
+|------------------------|--------------|-----------------|-------------| -------------|
+| [HU03](HU03) | Consultar listado de artistas | Como usuario visitante quiero ver el listado de artistas para escoger lo que más me interesan. | todos   | 3 | 
+| [HU04](HU04) | Consultar la información detallada de un artista | Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él. | todos | 5 | 
+| [HU05](HU05) | Consultar listado de coleccionistas | Como usuario quiero consultar el listado de coleccionistas para seleccionar el que más me interese.|todos| 3 | 
+
+## Control de cambios
+
+En el control de cambios, se hace el seguimiento de los cambios solicitados aun no se han incluido puesto que no ha habido retroalimentación.
+
+|**ID**   |  W6  |
+|----------------  |----------------|
+|     **Tipo**             | Diseño de tecnología |
+|        **Cambio**          | Se agregaron nuevas funcionalidades a la aplicación, tanto en estructura como para mejorar su rendimiento, primero se agregaron 3 nuevas historias de usuario, las cuales hicieron uso del Adapter, Repository, ViewModel, etc. así mismo se agrego corrutinas, y se conecto la información a la base de datos Room, para optimizar el código se hizo uso de Lint, y se hizo el debido arreglo de los errores o fallos que se observaron gracias a su uso. |
+|          **Impacto**        |     Se expandió el uso de memoria de la aplicación al agregar las distintas HU, no se observo impedimento alguno para aplicar las corrutinas ni los demás elementos del Sprint, se puede evidenciar una clara mejora en el rendimiento de la aplicación con las implementaciones    | 
+|        **Decisión**          | Se tratara de aplicar lo diseñado e implementado a las HU faltantes teniendo en cuenta que para el próximo sprint se propenderá para que la aplicación quede lo suficientemente bien para un MVP  | 
+
+
+## Vista funcional-Modelo componente-conector
+![DiagramaComponentes_AppVinilos vpd](https://user-images.githubusercontent.com/98656753/202945593-3a3c595d-99ee-4770-96e2-01dd9586621d.png)
+
+## Vista de información-Modelo de clases (Modelo de dominio de la aplicación)
+![class-diagram](https://user-images.githubusercontent.com/98656753/199753728-a3bcc1b8-173b-487c-a756-dc724c8cce80.jpeg)
+
+## Modelo de paquetes
+![Paquete de diagramas](https://user-images.githubusercontent.com/98656753/202945562-9280474f-a56d-4791-a25a-c7dbe301f7be.jpeg)
+
+## Enlace Documento de Arquitectura: 
+[Documento de Arquitectura Sprint 2.pdf](https://github.com/ChristianBorrasTorres/aplicaciones-moviles/files/10051914/Documento.de.Arquitectura.Sprint.2.pdf)
+
+## Enlace Documento de Estrategia de pruebas: 
+
+## Reflexión Estimación Sprint 1 y Burndownchart
+En la implementación de las tareas asignadas se revisó la estimación realizada para el Sprint 1 respecto a la ejecución real, lo que llevo a realización del siguiente cuadro:
+![cuadro sprint 1](https://user-images.githubusercontent.com/98656753/202945908-f16383b0-2894-4cbd-8e54-df8c5da276f9.png)
+A continuación se hizo una revisión del Burndown Chart como evidencia del avance
+durante el Sprint:
+![burndownchart](https://user-images.githubusercontent.com/98656753/202946028-7639f76d-e4ca-4097-8825-375f0b3f7193.png)
+## [Detalle de las micro optimizaciones](Detalle-de-las-micro-optimizaciones)
+Las micro optimizaciones realizadas y su detalle se pueden evidenciar tanto en la rama dispuesta para estas, asi mismo se presenta un documento con lo detallado:
+[OPTIMIZACION_LINT.pdf](https://github.com/ChristianBorrasTorres/aplicaciones-moviles/files/10052496/OPTIMIZACION_LINT.pdf)
+
+## [Resultados de la Estrategia de Pruebas](Resultados-de-la-Estrategia-de-Pruebas)
+[inventario-pruebas Sprint 2.xlsx](https://github.com/ChristianBorrasTorres/aplicaciones-moviles/files/10052492/inventario-pruebas.Sprint.2.xlsx)
+
+### Teniendo en cuenta las Historias de Usuario escogidas, se hizo uso de test manuales, (esto es navegar a través de la aplicación desde el celular), pruebas automatizadas con Espresso, en este punto se manifiesta que algunas historias se juntan, asi mismo se utilizo Android Monkeys y Firebase testlab, por lo anterior no se presentaron defectos o bugs que se debieran de reportar como se evidencia en el siguiente documento:
+
+
+
+Se puede acceder los escenarios, casos, y demás en las demás hojas del Excel:
+![pruebas](https://user-images.githubusercontent.com/98656753/200210674-84052b0d-e771-4fd4-966d-b259b30b0633.png)
+## [Resultados del perfilamiento](Resultados-del-perfilamiento)
+
 ## [Sprint 3](Sprint-3)
 
