@@ -19,6 +19,7 @@
 * [Retrospectiva Sprint 1](Retrospectiva-Sprint-1)
 * [Documento de Arquitectura Sprint 2](Documento-de-Arquitectura-Sprint-2)
 * [Estrategia de Pruebas Sprint 2](Estrategia-de-Pruebas-Sprint-2)
+* [Reflexión de la estimación de la iteración y burndownchart](Reflexión-de-la-estimación-de-la-iteración-y-burndownchart)
 * [Detalle de las micro optimizaciones](Detalle-de-las-micro-optimizaciones)
 * [Resultados de la Estrategia de Pruebas](Resultados-de-la-Estrategia-de-Pruebas)
 * [Resultados del perfilamiento](Resultados-del-perfilamiento)
