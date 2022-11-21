@@ -297,5 +297,11 @@ Se puede acceder los escenarios, casos, y demás en las demás hojas del Excel:
 ## [Resultados del perfilamiento](Resultados-del-perfilamiento)
 [Reporte de perfilamiento de la app.pdf](https://github.com/ChristianBorrasTorres/aplicaciones-moviles/files/10053399/Reporte.de.perfilamiento.de.la.app.pdf)
 
+Videos:
+
+https://youtu.be/gAUvfHjG93Y
+
+https://youtu.be/enyYy8bRWhY
+
 ## [Sprint 3](Sprint-3)
 
