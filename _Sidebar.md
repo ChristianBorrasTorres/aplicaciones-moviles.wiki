@@ -21,7 +21,7 @@
 * [Estrategia de Pruebas Sprint 2](Estrategia-de-Pruebas-Sprint-2)
 * [Reflexión de la estimación de la iteración y burndownchart](Reflexión-de-la-estimación-de-la-iteración-y-burndownchart)
 * [Detalle de las micro optimizaciones](Detalle-de-las-micro-optimizaciones)
-* [Resultados de la Estrategia de Pruebas](Resultados-de-la-Estrategia-de-Pruebas)
+* [Resultados de la Estrategia de Pruebas Sprint 2](Resultados-de-la-Estrategia-de-Pruebas-Sprint-2)
 * [Resultados del perfilamiento](Resultados-del-perfilamiento)
 #### [Sprint 3](Sprint-3)
 * [Reuniones Sprint 3](Reuniones-print-3)
