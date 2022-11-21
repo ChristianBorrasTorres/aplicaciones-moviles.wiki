@@ -18,6 +18,7 @@
 * [Reuniones Sprint 2](Reuniones-print-2)
 * [Retrospectiva Sprint 1](Retrospectiva-Sprint-1)
 * [Documento de Arquitectura Sprint 2](Documento-de-Arquitectura-Sprint-2)
+* [Estrategia de Pruebas Sprint 2](Estrategia-de-Pruebas-Sprint-2)
 * [Detalle de las micro optimizaciones](Detalle-de-las-micro-optimizaciones)
 * [Resultados de la Estrategia de Pruebas](Resultados-de-la-Estrategia-de-Pruebas)
 * [Resultados del perfilamiento](Resultados-del-perfilamiento)
