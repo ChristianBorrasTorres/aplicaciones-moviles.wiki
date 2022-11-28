@@ -25,6 +25,7 @@
 * [Resultados del perfilamiento](Resultados-del-perfilamiento)
 #### [Sprint 3](Sprint-3)
 * [Reuniones Sprint 3](Reuniones-print-3)
+* [Retrospectiva Sprint 2](Retrospectiva-Sprint-2)
 --------------
 #### Historias de usuario
 * [Planning Poker](Planning-Poker)
