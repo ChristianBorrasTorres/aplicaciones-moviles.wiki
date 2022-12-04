@@ -26,6 +26,13 @@
 #### [Sprint 3](Sprint-3)
 * [Reuniones Sprint 3](Reuniones-print-3)
 * [Retrospectiva Sprint 2](Retrospectiva-Sprint-2)
+* [Documento de Arquitectura Sprint 3](Documento-de-Arquitectura-Sprint-3)
+* [Estrategia de Pruebas Sprint 3](Estrategia-de-Pruebas-Sprint-3)
+* [Reflexión de la estimación de la iteración y burndownchart Sprint 2](Reflexión-de-la-estimación-de-la-iteración-y-burndownchart-Sprint-2)
+* [Detalle de las micro optimizaciones](Detalle-de-las-micro-optimizaciones)
+* [Resultados de la Estrategia de Pruebas Sprint 3](Resultados-de-la-Estrategia-de-Pruebas-Sprint-3)
+* [Resultados del perfilamiento Sprint 3](Resultados-del-perfilamiento-Sprint-3)
+* [Revisión de accesibilidad](Revisión-de-accesibilidad)
 --------------
 #### Historias de usuario
 * [Planning Poker](Planning-Poker)
