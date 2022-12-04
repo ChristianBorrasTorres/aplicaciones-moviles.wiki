@@ -33,6 +33,7 @@
 * [Resultados de la Estrategia de Pruebas Sprint 3](Resultados-de-la-Estrategia-de-Pruebas-Sprint-3)
 * [Resultados del perfilamiento Sprint 3](Resultados-del-perfilamiento-Sprint-3)
 * [Revisión de accesibilidad](Revisión-de-accesibilidad)
+* [Resultados de revisión de accesibilidad](Resultados-de-revisión-de-accesibilidad)
 --------------
 #### Historias de usuario
 * [Planning Poker](Planning-Poker)
