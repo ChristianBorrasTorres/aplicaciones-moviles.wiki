@@ -393,7 +393,7 @@ Se puede acceder los escenarios, casos, y demás en las demás hojas del Excel:
 
 ## [Resultados del perfilamiento Sprint 3](Resultados-del-perfilamiento-Sprint-3)
 
-## [Revisión de accesibilidad](Revisión-de-accesibilidad)
+## [Revisión/Analisis de accesibilidad](Revisión-de-accesibilidad)
 
 ## [Resultados de revisión de accesibilidad](Resultados-de-revisión-de-accesibilidad)
 ## [Internacionalización](Internacionalización)
