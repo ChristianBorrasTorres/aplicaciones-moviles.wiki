@@ -396,3 +396,4 @@ Se puede acceder los escenarios, casos, y demás en las demás hojas del Excel:
 ## [Revisión de accesibilidad](Revisión-de-accesibilidad)
 
 ## [Resultados de revisión de accesibilidad](Resultados-de-revisión-de-accesibilidad)
+## [Internacionalización](Internacionalización)
