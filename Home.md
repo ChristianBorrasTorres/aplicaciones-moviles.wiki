@@ -304,9 +304,95 @@ https://youtu.be/gAUvfHjG93Y
 https://youtu.be/enyYy8bRWhY
 
 ## [Sprint 3](Sprint-3)
+# [Reuniones Sprint 3](Reuniones-print-3)
+# [Retrospectiva Sprint 2](Retrospectiva-Sprint-2)
+# Documento de Arquitectura
+## Información del equipo de desarrollo
+
+| **Proyecto**     | Vinilos       | 
+|----------------  |----------------|
+
+
+| Grupo        | Grupo 3       | 
+|----------------  |----------------|
+
+
+
+|**Integrantes**   |   Nombre   |
+|----------------  |----------------|
+|                  | Patrick Mykoda | 
+|                  | Alba Ligia Cardona Montoya  | 
+|                  | Carlos Eduardo Villamil Castañeda         | 
+|                  | Christian Borrás Torres | 
+
+## Contexto
+El grupo ha sido contratado por la empresa The Software Design Company (TSDC) para crear la
+versión para dispositivos móviles de la aplicación Vinilos. Aprovechando la experiencia previa
+en desarrollo de aplicaciones. En esa medida, para la versión móvil se usará una API REST que está
+previamente desarrollada y es muy similar a la API que se ha utilizado en la versión web de Vinilos. El
+reto principal con la versión móvil de Vinilos es replicar la funcionalidad existente, teniendo en cuenta
+las restricciones de diseño que imponen los dispositivos móviles a nivel de hardware, políticas del
+sistema operativo Android y su modelo de programación. La versión que liberaremos al mercado será
+para dispositivos Android, por lo tanto, el desarrollo se hará utilizando el lenguaje Kotlin. 
+
+## Requerimientos
+| Identificador          | Nombre       | Descripción     | Responsable | Puntos de Historia | 
+|------------------------|--------------|-----------------|-------------| -------------|
+| [HU06](HU06) | Consultar la información detallada de coleccionista | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales. | @c.villamilc   | 5 | 
+| [HU07](HU07) | Crear álbum | Como coleccionista quiero agregar un álbum al listado. | @p.mykoda   | 5 | 
+| [HU08](HU08) |  Asociar tracks con un álbum | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo. | @p.mykoda | 5 | 
+
+## Control de cambios
+
+En el control de cambios, se hace el seguimiento de los cambios solicitados aun no se han incluido puesto que no ha habido retroalimentación.
+
+|**ID**   |  W8  |
+|----------------  |----------------|
+|     **Tipo**             | Diseño de tecnología |
+|        **Cambio**          | No se realizaron mayores micro optimizaciones al código, teniendo en cuenta el uso de cache para las imágenes, el uso de Room como base de datos, y las micro optimizaciones que se hacen con las nuevas historias de usuario agregadas, no obstante, si se realizaron las respectivas pruebas de accesibilidad, y se trato de hacer arreglos a aquellas sugerencias que dictaminaba la aplicación, así mismo, se realizo el ejercicio de internacionalización. |
+|          **Impacto**        |     La aplicación consume un poco más de recursos debido a las nuevas funcionalidades agregadas, no obstante, no se observa que genere errores o inconvenientes al momento de arrancarla o crearla, finalmente se obtiene una mayor accesibilidad en la aplicación.   | 
+|        **Decisión**          | Aumentar la accesibilidad de la aplicación para que los usuarios, (sean estos sin discapacidad, extranjeros etc…), tengan la posibilidad de hacer uso de ella sin ninguna dificultad  | 
+
+
+## Vista funcional-Modelo componente-conector
+![WhatsApp Image 2022-12-04 at 5 17 06 PM](https://user-images.githubusercontent.com/98656753/205547747-c6c5ea7b-2333-4ffa-b22d-a983a0238a3b.jpeg)
+
+
+## Vista de información-Modelo de clases (Modelo de dominio de la aplicación)
+![class-diagram](https://user-images.githubusercontent.com/98656753/199753728-a3bcc1b8-173b-487c-a756-dc724c8cce80.jpeg)
+
+## Modelo de paquetes
+![Paquete de diagramas](https://user-images.githubusercontent.com/98656753/202945562-9280474f-a56d-4791-a25a-c7dbe301f7be.jpeg)
+
+## Enlace Documento de Arquitectura: 
+
+[Documento.de.Arquitectura.Sprint.3.pdf](https://github.com/ChristianBorrasTorres/aplicaciones-moviles/files/10150572/Documento.de.Arquitectura.Sprint.3.pdf)
+
+## Enlace Documento de Estrategia de pruebas: 
+
+[Estragia.de.pruebas.Semana.8.pdf](https://github.com/ChristianBorrasTorres/aplicaciones-moviles/files/10150579/Estragia.de.pruebas.Semana.8.pdf)
+
 ## Reflexión Estimación Sprint 2 y Burndownchart
 En la implementación de las tareas asignadas se revisó la estimación realizada para el Sprint 2 y como se cumplio con las misma, cabe agregar que el tiempo estimado (exactamente 11 horas) fue lo que realmente se utilizo:
 ![reflexion estimacion](https://user-images.githubusercontent.com/98656753/205520012-49949ac1-fe19-454c-92cb-befb57b4b475.png)
 A continuación se hizo una revisión del Burndown Chart como evidencia del avance
 durante el Sprint 2:
 ![burndown chart](https://user-images.githubusercontent.com/98656753/205520022-c64fbca5-69d8-411d-8b4f-97b896e8ca8c.png)
+
+## [Detalle de las micro optimizaciones](Detalle-de-las-micro-optimizaciones)
+Las micro optimizaciones realizadas y su detalle se pueden evidenciar tanto en la rama dispuesta para estas, asi mismo se presenta un documento con lo detallado:
+[OPTIMIZACION_LINT.pdf](https://github.com/ChristianBorrasTorres/aplicaciones-moviles/files/10052496/OPTIMIZACION_LINT.pdf)
+
+## [Resultados de la Estrategia de Pruebas Sprint 3](Resultados-de-la-Estrategia-de-Pruebas-Sprint-3)
+### Teniendo en cuenta las Historias de Usuario escogidas, se hizo uso de test manuales, (esto es navegar a través de la aplicación desde el celular), pruebas automatizadas con Espresso, en este punto se manifiesta que algunas historias se juntan, asi mismo se utilizo pruebas de reconocimiento con Android Monkeys (aleatorias) y Firebase testlab (exploratorias sistemáticas), Test de accesibilidad que se encuentra en un documento aparte con sus respectivos resultados, por lo anterior no se presentaron defectos o bugs que se debieran de reportar como se evidencia en el siguiente documento:
+
+[inventario-pruebas.Sprint.3.xlsx](https://github.com/ChristianBorrasTorres/aplicaciones-moviles/files/10150533/inventario-pruebas.Sprint.3.xlsx)
+
+Se puede acceder los escenarios, casos, y demás en las demás hojas del Excel:
+![pruebas](https://user-images.githubusercontent.com/98656753/200210674-84052b0d-e771-4fd4-966d-b259b30b0633.png)
+
+## [Resultados del perfilamiento Sprint 3](Resultados-del-perfilamiento-Sprint-3)
+
+## [Revisión de accesibilidad](Revisión-de-accesibilidad)
+
+## [Resultados de revisión de accesibilidad](Resultados-de-revisión-de-accesibilidad)
