@@ -32,7 +32,7 @@
 * [Detalle de las micro optimizaciones](Detalle-de-las-micro-optimizaciones)
 * [Resultados de la Estrategia de Pruebas Sprint 3](Resultados-de-la-Estrategia-de-Pruebas-Sprint-3)
 * [Resultados del perfilamiento Sprint 3](Resultados-del-perfilamiento-Sprint-3)
-* [Revisión de accesibilidad](Revisión-de-accesibilidad)
+* [Revisión/Análisis de accesibilidad](Revisión-de-accesibilidad)
 * [Resultados de revisión de accesibilidad](Resultados-de-revisión-de-accesibilidad)
 * [Internacionalización](Internacionalización)
 --------------
